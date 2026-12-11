@@ -1,6 +1,7 @@
 const express = require('express');
 const cors = require('cors');
 const authRoutes = require('./routes/auth.routes');
+const eventRoutes = require('./routes/event.routes');
 
 function createApp(db) {
   const app = express();
@@ -16,6 +17,7 @@ function createApp(db) {
     res.json({ status: 'ok' });
   });
   app.use('/api/auth', authRoutes);
+  app.use('/api/events', eventRoutes);
 
   return app;
 }
