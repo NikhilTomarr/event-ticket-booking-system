@@ -111,8 +111,6 @@ All **18 integration tests** across **3 test suites** pass using Jest and Supert
 
 ## Screenshots
 
-*(Ensure your screenshots are saved inside the `screenshots/` folder with matching filenames)*
-
 ### Register
 ![Register Page](screenshots/register.png)
 
